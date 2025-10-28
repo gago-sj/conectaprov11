@@ -1,0 +1,1 @@
+const Orcamento={id:'',cliente_nome:'',descricao_servico:'',categoria:'',status:'aberto'};export default Orcamento;

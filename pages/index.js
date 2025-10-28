@@ -1,0 +1,1 @@
+import React from "react";import LayoutMain from "../layout/main";import Categorias from "../components/Categorias";export default function Page(){return(<LayoutMain title="Início" desc="Encontre profissionais e resolva serviços com segurança."><Categorias/></LayoutMain>);}

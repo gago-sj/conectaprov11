@@ -1,0 +1,1 @@
+const Profissional={id:'',nome:'',area:'',cidade:'',avaliacao:5,verificado:true};export default Profissional;

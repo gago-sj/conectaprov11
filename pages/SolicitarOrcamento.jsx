@@ -1,0 +1,1 @@
+import React from "react";import LayoutMain from "../layout/main";import Categorias from "../components/Categorias";export default function Page(){return(<LayoutMain title="Solicitar orçamento" desc="Descreva o serviço que precisa."><Categorias/></LayoutMain>);}

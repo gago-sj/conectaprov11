@@ -1,0 +1,1 @@
+import React from "react";import LayoutMain from "../layout/main";import Categorias from "../components/Categorias";export default function Page(){return(<LayoutMain title="Criar proposta" desc="Monte e envie uma proposta profissional."><Categorias/></LayoutMain>);}

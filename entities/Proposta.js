@@ -1,0 +1,1 @@
+const Proposta={id:'',orcamento_id:'',profissional_id:'',descricao:'',valor:'',status:'enviada'};export default Proposta;

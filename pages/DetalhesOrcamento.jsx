@@ -1,0 +1,1 @@
+import React from "react";import LayoutMain from "../layout/main";import Categorias from "../components/Categorias";export default function Page(){return(<LayoutMain title="Detalhes do orçamento" desc="Resumo do pedido do cliente."><Categorias/></LayoutMain>);}
